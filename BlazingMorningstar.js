@@ -1,0 +1,26 @@
+var iFileName = "Blazing Morningstar";
+
+WeaponsList["Blazing Morningstar"] = {
+name : "Blazing Morningstar",
+source : ["HB", 1],
+regExpSearch : /Blazing Morningstar/i,
+type : "Martial",
+ability : 1,
+abilitytodamage : true,
+damage : [1, 8, "piercing"][4, 6, "Fire"],
+range : "Melee",
+description : "Martial",
+list : "melee",
+modifiers : [1,"1"],
+isMagicWeapon : true,
+}
+
+MagicItemsList["Blazing Morningstar"] = {
+name : "Blazing Morningstar",
+source : ["HB", 0],
+type : "weapon",
+rarity : "artifact",
+attunement : true,
+weight : 14,
+description : "The weapon of Ravana; Tiamat's Bane.",
+}
