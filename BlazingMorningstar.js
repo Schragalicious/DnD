@@ -2,7 +2,7 @@ var iFileName = "Blazing Morningstar";
 
 WeaponsList["Blazing Morningstar"] = {
 name : "Blazing Morningstar",
-source : ["HB", 1],
+source : ["HB", 2],
 regExpSearch : /Blazing Morningstar/i,
 type : "Martial",
 ability : 1,
@@ -10,7 +10,7 @@ abilitytodamage : true,
 damage : [1, 8, "piercing"],
 range : "Melee",
 description : "Martial",
-tooltip : "On hit, does an additional 4d6 Fire Damage",
+tooltip : "On hit, does an additional 4d6 Fire Damage.",
 list : "melee",
 modifiers : [1,"1"],
 isMagicWeapon : true,
@@ -18,7 +18,7 @@ isMagicWeapon : true,
 
 MagicItemsList["Blazing Morningstar"] = {
 name : "Blazing Morningstar",
-source : ["HB", 0],
+source : ["HB", 2],
 type : "weapon",
 rarity : "artifact",
 attunement : true,
